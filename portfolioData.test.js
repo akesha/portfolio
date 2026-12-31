@@ -5,7 +5,7 @@ import { profile, tools } from "./portfolioData.js";
 
 test("portfolio profile has primary identity and links", () => {
   assert.equal(profile.name, "Dr. Akesha Horton");
-  assert.equal(profile.stats[0].value, "44");
+  assert.equal(profile.stats[0].value, "45");
   assert.ok(profile.links.length >= 3);
 
   for (const link of profile.links) {
@@ -15,8 +15,8 @@ test("portfolio profile has primary identity and links", () => {
   }
 });
 
-test("tool archive has 44 complete tools with local thumbnails", async () => {
-  assert.equal(tools.length, 44);
+test("tool archive has 45 complete tools with local thumbnails", async () => {
+  assert.equal(tools.length, 45);
   assert.equal(new Set(tools.map((tool) => tool.id)).size, tools.length);
 
   for (const tool of tools) {
