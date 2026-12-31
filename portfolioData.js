@@ -7,7 +7,7 @@ export const profile = {
   focus: "AI-built tools for educators, coaches, and curious learners",
   bio: "A collection of interactive tools built using AI for educators, coaches, researchers, and anyone who thinks learning should be smarter than a slide deck.",
   stats: [
-    { label: "Tools", value: "43" },
+    { label: "Tools", value: "44" },
     { label: "Focus", value: "Teaching" },
     { label: "Built with", value: "AI" },
   ],
@@ -102,6 +102,18 @@ export const tools = [
     tags: ["Course audit", "AI policy", "Assessment"],
     audience: "Luddy faculty",
     format: "AI course audit",
+  },
+  {
+    id: "song-prompt-studio",
+    title: "Song Prompt Studio",
+    category: "AI & EdTech",
+    url: "https://akesha.github.io/songpromptstudio/",
+    image: "./assets/current/44.png",
+    summary:
+      "A hands-on course for making songs with Suno, written for people who do not play an instrument. Twelve short lessons, each with a video, teach the words for the sound in your head. A Sound Lab plays recorded previews of genres, instruments, and textures, and a Builder turns your picks into a prompt you can paste into Suno. The Library explains 157 instruments from 22 regional groups in plain words.",
+    tags: ["Suno", "Music prompts", "Sound vocabulary"],
+    audience: "Non-musicians and anyone learning to prompt AI music",
+    format: "Interactive course + sound lab",
   },
   {
     id: "vision-board-2027",
