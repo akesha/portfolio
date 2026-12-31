@@ -7,7 +7,7 @@ const profile = {
   focus: "AI-built tools for educators, coaches, and curious learners",
   bio: "A collection of interactive tools built using AI for educators, coaches, researchers, and anyone who thinks learning should be smarter than a slide deck.",
   stats: [
-    { label: "Tools", value: "42" },
+    { label: "Tools", value: "43" },
     { label: "Focus", value: "Teaching" },
     { label: "Built with", value: "AI" },
   ],
@@ -102,6 +102,18 @@ const tools = [
     tags: ["Course audit", "AI policy", "Assessment"],
     audience: "Luddy faculty",
     format: "AI course audit",
+  },
+  {
+    id: "vision-board-2027",
+    title: "2027 Vision Board",
+    category: "Coaching & Strengths",
+    url: "https://akesha.github.io/newvision/",
+    image: "./assets/current/43.png",
+    summary:
+      "A vision board site anyone can complete in their own browser. Choose three pictures, then build a draggable board of goals, photos, and word stickers. It includes a short tutorial on writing a goal you can tick off, a gentle starting guide for health goals, and ways to save, print, or share the board. Nothing is sent anywhere. Based on the vision board app by Brooke Wright.",
+    tags: ["Vision board", "Goal setting", "Health goals"],
+    audience: "Coaching clients, faculty, and anyone planning a year",
+    format: "Guided builder",
   },
   {
     id: "canvas-frameworks",
