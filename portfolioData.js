@@ -7,7 +7,7 @@ export const profile = {
   focus: "AI-built tools for educators, coaches, and curious learners",
   bio: "A collection of interactive tools built using AI for educators, coaches, researchers, and anyone who thinks learning should be smarter than a slide deck.",
   stats: [
-    { label: "Tools", value: "44" },
+    { label: "Tools", value: "45" },
     { label: "Focus", value: "Teaching" },
     { label: "Built with", value: "AI" },
   ],
@@ -102,6 +102,18 @@ export const tools = [
     tags: ["Course audit", "AI policy", "Assessment"],
     audience: "Luddy faculty",
     format: "AI course audit",
+  },
+  {
+    id: "greeting-card-studio",
+    title: "Greeting Card Studio",
+    category: "Lifestyle & Productivity",
+    url: "https://akesha.github.io/Cardmaker/",
+    image: "./assets/current/45.png",
+    summary:
+      "A greeting card maker that runs in the browser. Say who the card is for and the occasion, and five AI helpers write the words, sketch ideas, arrange the layout, critique the draft, and draw the final card. Pick a song that plays when the card opens, edit the words, remix the layout, then save the card as a PNG or print it. It works on a built-in engine, or you can connect your own OpenAI or Gemini key.",
+    tags: ["Greeting cards", "AI helpers", "Printable"],
+    audience: "Anyone making a card for someone",
+    format: "Card studio",
   },
   {
     id: "song-prompt-studio",
